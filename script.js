@@ -2,11 +2,11 @@
 class Person {
 	constructor(name,age){
 		this.age = age;
-		this.name = name;
+		this._name = name;
 	}
 
 	getName(){
-		return this.name;
+		return this._name;
 	}
 
 	setAge(age){
