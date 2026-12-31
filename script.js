@@ -5,11 +5,11 @@ class Person {
 		this.name = name;
 	}
 
-	getName(){
+	name(){
 		return this._name;
 	}
 
-	setAge(age){
+	age(age){
 		this._age = age;
 	}
 }
